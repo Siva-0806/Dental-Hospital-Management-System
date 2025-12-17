@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.examly.springapp.SpringappApplicationTests" time="4.411" tests="79" errors="0" skipped="0" failures="60">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.examly.springapp.SpringappApplicationTests" time="3.593" tests="79" errors="0" skipped="0" failures="41">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -14,7 +14,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
-    <property name="sun.java.command" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter13055200845434770146.jar /home/coder/project/workspace/springapp/target/surefire 2025-12-16T10-51-01_749-jvmRun1 surefire12177223721998676105tmp surefire_017577646658029441004tmp"/>
+    <property name="sun.java.command" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter12852031739331263257.jar /home/coder/project/workspace/springapp/target/surefire 2025-12-17T07-30-01_245-jvmRun1 surefire15893958059526369734tmp surefire_08543342525654379391tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/home/coder/project/workspace/springapp/target/test-classes:/home/coder/project/workspace/springapp/target/classes:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.4.12/spring-boot-starter-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter/3.4.12/spring-boot-starter-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.4.12/spring-boot-starter-logging-3.4.12.jar:/home/coder/.m2/repository/ch/qos/logback/logback-classic/1.5.21/logback-classic-1.5.21.jar:/home/coder/.m2/repository/ch/qos/logback/logback-core/1.5.21/logback-core-1.5.21.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/coder/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/coder/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/coder/.m2/repository/org/yaml/snakeyaml/2.3/snakeyaml-2.3.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.4.12/spring-boot-starter-jdbc-3.4.12.jar:/home/coder/.m2/repository/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar:/home/coder/.m2/repository/org/springframework/spring-jdbc/6.2.14/spring-jdbc-6.2.14.jar:/home/coder/.m2/repository/org/hibernate/orm/hibernate-core/6.6.36.Final/hibernate-core-6.6.36.Final.jar:/home/coder/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/coder/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/coder/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/home/coder/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/home/coder/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/home/coder/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/home/coder/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/coder/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/home/coder/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/coder/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/coder/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-jpa/3.4.12/spring-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-commons/3.4.12/spring-data-commons-3.4.12.jar:/home/coder/.m2/repository/org/springframework/spring-orm/6.2.14/spring-orm-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-context/6.2.14/spring-context-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-aop/6.2.14/spring-aop-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-tx/6.2.14/spring-tx-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-beans/6.2.14/spring-beans-6.2.14.jar:/home/coder/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/coder/.m2/repository/org/springframework/spring-aspects/6.2.14/spring-aspects-6.2.14.jar:/home/coder/.m2/repository/org/aspectj/aspectjweaver/1.9.25/aspectjweaver-1.9.25.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.4.12/spring-boot-starter-web-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.4.12/spring-boot-starter-json-3.4.12.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.18.5/jackson-databind-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.18.5/jackson-annotations-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.5/jackson-core-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.5/jackson-datatype-jdk8-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.5/jackson-datatype-jsr310-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.5/jackson-module-parameter-names-2.18.5.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.4.12/spring-boot-starter-tomcat-3.4.12.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.49/tomcat-embed-core-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.49/tomcat-embed-el-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.49/tomcat-embed-websocket-10.1.49.jar:/home/coder/.m2/repository/org/springframework/spring-web/6.2.14/spring-web-6.2.14.jar:/home/coder/.m2/repository/io/micrometer/micrometer-observation/1.14.13/micrometer-observation-1.14.13.jar:/home/coder/.m2/repository/io/micrometer/micrometer-commons/1.14.13/micrometer-commons-1.14.13.jar:/home/coder/.m2/repository/org/springframework/spring-webmvc/6.2.14/spring-webmvc-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-expression/6.2.14/spring-expression-6.2.14.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-devtools/3.4.12/spring-boot-devtools-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot/3.4.12/spring-boot-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.4.12/spring-boot-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.4.12/spring-boot-starter-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test/3.4.12/spring-boot-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.4.12/spring-boot-test-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/coder/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/home/coder/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/coder/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/coder/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/coder/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/coder/.m2/repository/org/assertj/assertj-core/3.26.3/assertj-core-3.26.3.jar:/home/coder/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/coder/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/home/coder/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/home/coder/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:/home/coder/.m2/repository/org/mockito/mockito-core/5.14.2/mockito-core-5.14.2.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy-agent/1.15.11/byte-buddy-agent-1.15.11.jar:/home/coder/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/coder/.m2/repository/org/mockito/mockito-junit-jupiter/5.14.2/mockito-junit-jupiter-5.14.2.jar:/home/coder/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/coder/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/coder/.m2/repository/org/springframework/spring-core/6.2.14/spring-core-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-jcl/6.2.14/spring-jcl-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-test/6.2.14/spring-test-6.2.14.jar:/home/coder/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="FILE_LOG_CHARSET" value="UTF-8"/>
     <property name="java.awt.headless" value="true"/>
-    <property name="surefire.real.class.path" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter13055200845434770146.jar"/>
+    <property name="surefire.real.class.path" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter12852031739331263257.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.17+10-Debian-1deb11u1"/>
     <property name="user.name" value="coder"/>
@@ -48,7 +48,7 @@
     <property name="user.dir" value="/home/coder/project/workspace/springapp"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="PID" value="20807"/>
+    <property name="PID" value="29784"/>
     <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
     <property name="native.encoding" value="UTF-8"/>
     <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
@@ -59,10 +59,10 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="Day3_test_Controller_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.378">
-    <system-out><![CDATA[10:51:02.522 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.examly.springapp.SpringappApplicationTests]: SpringappApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-10:51:02.628 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.examly.springapp.SpringappApplication for test class com.examly.springapp.SpringappApplicationTests
-10:51:02.751 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+  <testcase name="Day3_test_Controller_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.341">
+    <system-out><![CDATA[07:30:01.983 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.examly.springapp.SpringappApplicationTests]: SpringappApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+07:30:02.066 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.examly.springapp.SpringappApplication for test class com.examly.springapp.SpringappApplicationTests
+07:30:02.164 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -73,20 +73,20 @@
 
  :: Spring Boot ::               (v3.4.12)
 
-2025-12-16T10:51:02.968Z  INFO 20807 --- [           main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 20807 (started by coder in /home/coder/project/workspace/springapp)
-2025-12-16T10:51:02.969Z  INFO 20807 --- [           main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
-2025-12-16T10:51:03.506Z  INFO 20807 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-12-16T10:51:03.524Z  INFO 20807 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 JPA repository interfaces.
-2025-12-16T10:51:03.796Z  INFO 20807 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-12-16T10:51:03.828Z  INFO 20807 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
-2025-12-16T10:51:03.852Z  INFO 20807 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-12-16T10:51:04.047Z  INFO 20807 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-12-16T10:51:04.068Z  INFO 20807 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-12-16T10:51:04.210Z  INFO 20807 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b5ad306
-2025-12-16T10:51:04.211Z  INFO 20807 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-12-16T10:51:04.229Z  WARN 20807 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-12-16T10:51:04.230Z  WARN 20807 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
-2025-12-16T10:51:04.248Z  INFO 20807 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-12-17T07:30:02.349Z  INFO 29784 --- [           main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 29784 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-17T07:30:02.350Z  INFO 29784 --- [           main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-17T07:30:02.820Z  INFO 29784 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-17T07:30:02.855Z  INFO 29784 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 28 ms. Found 1 JPA repository interface.
+2025-12-17T07:30:03.087Z  INFO 29784 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-17T07:30:03.115Z  INFO 29784 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-17T07:30:03.140Z  INFO 29784 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-17T07:30:03.310Z  INFO 29784 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-17T07:30:03.328Z  INFO 29784 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-17T07:30:03.448Z  INFO 29784 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e3252
+2025-12-17T07:30:03.450Z  INFO 29784 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-17T07:30:03.464Z  WARN 29784 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-17T07:30:03.465Z  WARN 29784 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-17T07:30:03.479Z  INFO 29784 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0
@@ -94,7 +94,7 @@
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-12-16T10:51:04.902Z  INFO 20807 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-17T07:30:04.007Z  INFO 29784 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
 Hibernate: drop table if exists appointment
 Hibernate: drop table if exists doctor
 Hibernate: drop table if exists medical_record
@@ -103,212 +103,66 @@ Hibernate: create table appointment (appointment_id bigint not null, appointment
 Hibernate: create table doctor (doctor_id bigint not null, contact_number varchar(255), name varchar(255), specialization varchar(255), primary key (doctor_id)) engine=InnoDB
 Hibernate: create table medical_record (patient_id bigint, record_id bigint not null, diagnosis varchar(255), prescription varchar(255), primary key (record_id)) engine=InnoDB
 Hibernate: create table patient (age integer not null, patient_id bigint not null, address varchar(255), email varchar(255), name varchar(255), phone varchar(255), primary key (patient_id)) engine=InnoDB
-2025-12-16T10:51:05.434Z  INFO 20807 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-12-16T10:51:05.557Z  WARN 20807 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-12-16T10:51:05.912Z  INFO 20807 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2025-12-16T10:51:05.912Z  INFO 20807 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2025-12-16T10:51:05.915Z  INFO 20807 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
-2025-12-16T10:51:05.944Z  INFO 20807 --- [           main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.202 seconds (process running for 3.979)
+2025-12-17T07:30:04.162Z  INFO 29784 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-17T07:30:04.261Z  WARN 29784 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-17T07:30:04.639Z  INFO 29784 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-17T07:30:04.639Z  INFO 29784 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-17T07:30:04.641Z  INFO 29784 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-17T07:30:04.661Z  INFO 29784 --- [           main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 2.504 seconds (process running for 3.179)
 ]]></system-out>
   </testcase>
-  <testcase name="Day3_test_Model_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day3_test_Model_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
   <testcase name="Day3_test_Service_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
   <testcase name="Day3_test_Repository_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
   <testcase name="Day4_test_DoctorModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
   <testcase name="Day4_test_PatientModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
-  <testcase name="Day4_test_Appointment_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day4_test_MedicalRecord_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day4_test_Patient_Has_Entity_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day4_test_Appointment_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day4_test_MedicalRecord_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day4_test_Patient_Has_Entity_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
   <testcase name="test_Patient_Has_Id_Annotation_On_Field" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
   <testcase name="Day5_test_DoctorRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
   <testcase name="Day5_test_PatientRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day5_test_AppointmentRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day5_test_MedicalRecordRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day5_test_DoctorRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_AppointmentRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day5_test_MedicalRecordRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_DoctorRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day5_test_PatientRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day5_test_AppointmentRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day5_test_MedicalRecordRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
-  <testcase name="Day5_test_AdminRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day6_test_DoctorController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.007">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_File_Exists(SpringappApplicationTests.java:197)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_PatientController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_PatientController_File_Exists(SpringappApplicationTests.java:202)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_AppointmentController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_AppointmentController_File_Exists(SpringappApplicationTests.java:207)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_MedicalRecordController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_File_Exists(SpringappApplicationTests.java:212)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_DoctorController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on DoctorController.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_RestController_Annotation(SpringappApplicationTests.java:224)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_PatientController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on PatientController.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_PatientController_Has_RestController_Annotation(SpringappApplicationTests.java:234)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_AppointmentController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on AppointmentController.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_AppointmentController_Has_RestController_Annotation(SpringappApplicationTests.java:244)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_MedicalRecordController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on MedicalRecordController.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_Has_RestController_Annotation(SpringappApplicationTests.java:254)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_DoctorController_Has_PostMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PostMapping(SpringappApplicationTests.java:279)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_DoctorController_Has_GetMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_GetMapping(SpringappApplicationTests.java:304)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_DoctorController_Has_PutMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PutMapping(SpringappApplicationTests.java:329)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_test_DoctorController_Has_DeleteMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.011">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_DeleteMapping(SpringappApplicationTests.java:353)
-]]></failure>
-  </testcase>
-  <testcase name="Day6_testCreateDoctor_NoBody_StatusBadRequest" classname="com.examly.springapp.SpringappApplicationTests" time="0.076">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<400> but was:<404>
-	at com.examly.springapp.SpringappApplicationTests.Day6_testCreateDoctor_NoBody_StatusBadRequest(SpringappApplicationTests.java:364)
-]]></failure>
-    <system-out><![CDATA[
-MockHttpServletRequest:
-      HTTP Method = POST
-      Request URI = /doctors
-       Parameters = {}
-          Headers = [Content-Type:"application/json;charset=UTF-8"]
-             Body = null
-    Session Attrs = {}
-
-Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
-
-Async:
-    Async started = false
-     Async result = null
-
-Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
-
-ModelAndView:
-        View name = null
-             View = null
-            Model = null
-
-FlashMap:
-       Attributes = null
-
-MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource doctors.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
-     Content type = null
-             Body = 
-    Forwarded URL = null
-   Redirected URL = null
-          Cookies = []
-]]></system-out>
-  </testcase>
-  <testcase name="Day6_testGetAllDoctor_StatusNoCotent" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<204> but was:<404>
-	at com.examly.springapp.SpringappApplicationTests.Day6_testGetAllDoctor_StatusNoCotent(SpringappApplicationTests.java:371)
-]]></failure>
-    <system-out><![CDATA[
-MockHttpServletRequest:
-      HTTP Method = GET
-      Request URI = /doctors
-       Parameters = {}
-          Headers = []
-             Body = null
-    Session Attrs = {}
-
-Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
-
-Async:
-    Async started = false
-     Async result = null
-
-Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
-
-ModelAndView:
-        View name = null
-             View = null
-            Model = null
-
-FlashMap:
-       Attributes = null
-
-MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource doctors.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
-     Content type = null
-             Body = 
-    Forwarded URL = null
-   Redirected URL = null
-          Cookies = []
-]]></system-out>
-  </testcase>
-  <testcase name="Day7_test_DoctorController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_RequestMapping(SpringappApplicationTests.java:395)
-]]></failure>
-  </testcase>
-  <testcase name="Day7_test_PatientController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ PatientController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_RequestMapping(SpringappApplicationTests.java:419)
-]]></failure>
-  </testcase>
-  <testcase name="Day7_test_AppointmentController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ AppointmentController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_AppointmentController_Has_RequestMapping(SpringappApplicationTests.java:443)
-]]></failure>
-  </testcase>
-  <testcase name="Day7_test_MedicalRecordController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ MedicalRecordController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_MedicalRecordController_Has_RequestMapping(SpringappApplicationTests.java:467)
-]]></failure>
-  </testcase>
-  <testcase name="Day7_test_AdminController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
+  <testcase name="Day5_test_AppointmentRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_MedicalRecordRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_AdminRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
+  <testcase name="Day6_test_DoctorController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_PatientController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_AppointmentController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_MedicalRecordController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_DoctorController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_PatientController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_AppointmentController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_MedicalRecordController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_DoctorController_Has_PostMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_DoctorController_Has_GetMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_DoctorController_Has_PutMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_DoctorController_Has_DeleteMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_testCreateDoctor_NoBody_StatusBadRequest" classname="com.examly.springapp.SpringappApplicationTests" time="0.066"/>
+  <testcase name="Day6_testGetAllDoctor_StatusNoCotent" classname="com.examly.springapp.SpringappApplicationTests" time="0.005"/>
+  <testcase name="Day7_test_DoctorController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_PatientController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_AppointmentController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_MedicalRecordController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_AdminController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ AdminController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_AdminController_Has_RequestMapping(SpringappApplicationTests.java:491)
 ]]></failure>
   </testcase>
   <testcase name="Day7_test_DoctorController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_PathVariable(SpringappApplicationTests.java:518)
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ No @PathVariable annotation found in any method parameter of CategoryController ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_PathVariable(SpringappApplicationTests.java:515)
 ]]></failure>
   </testcase>
-  <testcase name="Day7_test_PatientController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
-    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ PatientController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_PathVariable(SpringappApplicationTests.java:546)
+  <testcase name="Day7_test_PatientController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: ❌ No @PathVariable found in any method parameter of ProductController ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_PathVariable(SpringappApplicationTests.java:543)
 ]]></failure>
   </testcase>
-  <testcase name="Day8_test_DoctorService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day8_test_DoctorService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_DoctorService_File_Exists(SpringappApplicationTests.java:557)
 ]]></failure>
@@ -318,7 +172,7 @@ MockHttpServletResponse:
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_PatientService_File_Exists(SpringappApplicationTests.java:562)
 ]]></failure>
   </testcase>
-  <testcase name="Day8_test_AppointmentService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day8_test_AppointmentService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_AppointmentService_File_Exists(SpringappApplicationTests.java:567)
 ]]></failure>
@@ -338,7 +192,7 @@ MockHttpServletResponse:
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_DoctorServiceImpl_File_Exists(SpringappApplicationTests.java:582)
 ]]></failure>
   </testcase>
-  <testcase name="Day8_test_PatientServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day8_test_PatientServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_PatientServiceImpl_File_Exists(SpringappApplicationTests.java:587)
 ]]></failure>
@@ -348,19 +202,21 @@ MockHttpServletResponse:
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_AppointmentServiceImpl_File_Exists(SpringappApplicationTests.java:592)
 ]]></failure>
   </testcase>
-  <testcase name="Day8_test_MedicalRecordServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day8_test_MedicalRecordServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_MedicalRecordServiceImpl_File_Exists(SpringappApplicationTests.java:597)
 ]]></failure>
   </testcase>
-  <testcase name="Day8_test_AdminServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day8_test_AdminServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_AdminServiceImpl_File_Exists(SpringappApplicationTests.java:602)
 ]]></failure>
   </testcase>
-  <testcase name="Day8_testAddDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<404>
-	at com.examly.springapp.SpringappApplicationTests.Day8_testAddDoctor(SpringappApplicationTests.java:616)
+  <testcase name="Day8_testAddDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.031">
+    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: No value at JSON path "$.name"
+	at com.examly.springapp.SpringappApplicationTests.Day8_testAddDoctor(SpringappApplicationTests.java:617)
+Caused by: java.lang.IllegalArgumentException: json can not be null or empty
+	at com.examly.springapp.SpringappApplicationTests.Day8_testAddDoctor(SpringappApplicationTests.java:617)
 ]]></failure>
     <system-out><![CDATA[
 MockHttpServletRequest:
@@ -372,14 +228,15 @@ MockHttpServletRequest:
     Session Attrs = {}
 
 Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+             Type = com.examly.springapp.controller.DoctorController
+           Method = com.examly.springapp.controller.DoctorController#createDoctor(Object)
 
 Async:
     Async started = false
      Async result = null
 
 Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
+             Type = null
 
 ModelAndView:
         View name = null
@@ -390,9 +247,9 @@ FlashMap:
        Attributes = null
 
 MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource doctors.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+           Status = 201
+    Error message = null
+          Headers = []
      Content type = null
              Body = 
     Forwarded URL = null
@@ -400,49 +257,8 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day8_testGetAllDoctors" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
-	at com.examly.springapp.SpringappApplicationTests.Day8_testGetAllDoctors(SpringappApplicationTests.java:627)
-]]></failure>
-    <system-out><![CDATA[
-MockHttpServletRequest:
-      HTTP Method = GET
-      Request URI = /doctors
-       Parameters = {}
-          Headers = [Accept:"application/json"]
-             Body = null
-    Session Attrs = {}
-
-Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
-
-Async:
-    Async started = false
-     Async result = null
-
-Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
-
-ModelAndView:
-        View name = null
-             View = null
-            Model = null
-
-FlashMap:
-       Attributes = null
-
-MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource doctors.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
-     Content type = null
-             Body = 
-    Forwarded URL = null
-   Redirected URL = null
-          Cookies = []
-]]></system-out>
-  </testcase>
-  <testcase name="Day8_testGetDoctorById" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
+  <testcase name="Day8_testGetAllDoctors" classname="com.examly.springapp.SpringappApplicationTests" time="0.016"/>
+  <testcase name="Day8_testGetDoctorById" classname="com.examly.springapp.SpringappApplicationTests" time="0.008">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testGetDoctorById(SpringappApplicationTests.java:638)
 ]]></failure>
@@ -484,7 +300,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day8_testUpdateDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
+  <testcase name="Day8_testUpdateDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testUpdateDoctor(SpringappApplicationTests.java:653)
 ]]></failure>
@@ -526,7 +342,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_PageNumberApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
+  <testcase name="Day9_testPagination_PageNumberApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied(SpringappApplicationTests.java:666)
 ]]></failure>
@@ -568,7 +384,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_PageSizeApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
+  <testcase name="Day9_testPagination_PageSizeApplied" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied(SpringappApplicationTests.java:675)
 ]]></failure>
@@ -610,7 +426,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_SortingPresent" classname="com.examly.springapp.SpringappApplicationTests" time="0.022">
+  <testcase name="Day9_testPagination_SortingPresent" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_SortingPresent(SpringappApplicationTests.java:684)
 ]]></failure>
@@ -652,7 +468,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_ContentArrayExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.007">
+  <testcase name="Day9_testPagination_ContentArrayExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayExists(SpringappApplicationTests.java:694)
 ]]></failure>
@@ -694,7 +510,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_TotalElementsExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
+  <testcase name="Day9_testPagination_TotalElementsExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists(SpringappApplicationTests.java:703)
 ]]></failure>
@@ -736,7 +552,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_TotalPagesExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+  <testcase name="Day9_testPagination_TotalPagesExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.012">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists(SpringappApplicationTests.java:712)
 ]]></failure>
@@ -778,11 +594,12 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day10_testAddPatient" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<404>
+  <testcase name="Day10_testAddPatient" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<405>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testAddPatient(SpringappApplicationTests.java:727)
 ]]></failure>
-    <system-out><![CDATA[
+    <system-out><![CDATA[2025-12-17T07:30:05.350Z  WARN 29784 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+
 MockHttpServletRequest:
       HTTP Method = POST
       Request URI = /patients
@@ -792,14 +609,14 @@ MockHttpServletRequest:
     Session Attrs = {}
 
 Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+             Type = null
 
 Async:
     Async started = false
      Async result = null
 
 Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
+             Type = org.springframework.web.HttpRequestMethodNotSupportedException
 
 ModelAndView:
         View name = null
@@ -810,9 +627,9 @@ FlashMap:
        Attributes = null
 
 MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource patients.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+           Status = 405
+    Error message = Method 'POST' is not supported.
+          Headers = [Allow:"GET"]
      Content type = null
              Body = 
     Forwarded URL = null
@@ -820,7 +637,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day10_testGetPatientById" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+  <testcase name="Day10_testGetPatientById" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetPatientById(SpringappApplicationTests.java:738)
 ]]></failure>
@@ -904,9 +721,11 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day10_testAddDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<404>
-	at com.examly.springapp.SpringappApplicationTests.Day10_testAddDoctor(SpringappApplicationTests.java:771)
+  <testcase name="Day10_testAddDoctor" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: No value at JSON path "$.name"
+	at com.examly.springapp.SpringappApplicationTests.Day10_testAddDoctor(SpringappApplicationTests.java:772)
+Caused by: java.lang.IllegalArgumentException: json can not be null or empty
+	at com.examly.springapp.SpringappApplicationTests.Day10_testAddDoctor(SpringappApplicationTests.java:772)
 ]]></failure>
     <system-out><![CDATA[
 MockHttpServletRequest:
@@ -918,14 +737,15 @@ MockHttpServletRequest:
     Session Attrs = {}
 
 Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+             Type = com.examly.springapp.controller.DoctorController
+           Method = com.examly.springapp.controller.DoctorController#createDoctor(Object)
 
 Async:
     Async started = false
      Async result = null
 
 Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
+             Type = null
 
 ModelAndView:
         View name = null
@@ -936,9 +756,9 @@ FlashMap:
        Attributes = null
 
 MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource doctors.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+           Status = 201
+    Error message = null
+          Headers = []
      Content type = null
              Body = 
     Forwarded URL = null
@@ -988,7 +808,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day11_testAddMedicalRecord" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+  <testcase name="Day11_testAddMedicalRecord" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testAddMedicalRecord(SpringappApplicationTests.java:812)
 ]]></failure>
@@ -1030,11 +850,12 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="testGetMedicalRecordsByPatient_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<404>
+  <testcase name="testGetMedicalRecordsByPatient_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
+    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<405>
 	at com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Positive(SpringappApplicationTests.java:828)
 ]]></failure>
-    <system-out><![CDATA[
+    <system-out><![CDATA[2025-12-17T07:30:05.379Z  WARN 29784 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+
 MockHttpServletRequest:
       HTTP Method = POST
       Request URI = /patients
@@ -1044,14 +865,14 @@ MockHttpServletRequest:
     Session Attrs = {}
 
 Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+             Type = null
 
 Async:
     Async started = false
      Async result = null
 
 Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
+             Type = org.springframework.web.HttpRequestMethodNotSupportedException
 
 ModelAndView:
         View name = null
@@ -1062,9 +883,9 @@ FlashMap:
        Attributes = null
 
 MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource patients.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+           Status = 405
+    Error message = Method 'POST' is not supported.
+          Headers = [Allow:"GET"]
      Content type = null
              Body = 
     Forwarded URL = null
@@ -1072,7 +893,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="testGetMedicalRecordsByPatient_Negative" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+  <testcase name="testGetMedicalRecordsByPatient_Negative" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Negative(SpringappApplicationTests.java:859)
 ]]></failure>
@@ -1156,7 +977,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day11_testUpdateMedicalRecord" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+  <testcase name="Day11_testUpdateMedicalRecord" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testUpdateMedicalRecord(SpringappApplicationTests.java:882)
 ]]></failure>
@@ -1198,11 +1019,12 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testAddAppointment" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
-    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<404>
+  <testcase name="Day12_testAddAppointment" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
+    <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<201> but was:<405>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testAddAppointment(SpringappApplicationTests.java:904)
 ]]></failure>
-    <system-out><![CDATA[
+    <system-out><![CDATA[2025-12-17T07:30:05.397Z  WARN 29784 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+
 MockHttpServletRequest:
       HTTP Method = POST
       Request URI = /appointments
@@ -1212,14 +1034,14 @@ MockHttpServletRequest:
     Session Attrs = {}
 
 Handler:
-             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+             Type = null
 
 Async:
     Async started = false
      Async result = null
 
 Resolved Exception:
-             Type = org.springframework.web.servlet.resource.NoResourceFoundException
+             Type = org.springframework.web.HttpRequestMethodNotSupportedException
 
 ModelAndView:
         View name = null
@@ -1230,9 +1052,9 @@ FlashMap:
        Attributes = null
 
 MockHttpServletResponse:
-           Status = 404
-    Error message = No static resource appointments.
-          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+           Status = 405
+    Error message = Method 'POST' is not supported.
+          Headers = [Allow:"GET"]
      Content type = null
              Body = 
     Forwarded URL = null
@@ -1240,7 +1062,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testGetAppointmentsByStatus_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
+  <testcase name="Day12_testGetAppointmentsByStatus_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentsByStatus_Positive(SpringappApplicationTests.java:914)
 ]]></failure>
@@ -1282,7 +1104,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testGetAppointmentsByStatus_NoData" classname="com.examly.springapp.SpringappApplicationTests" time="0.004">
+  <testcase name="Day12_testGetAppointmentsByStatus_NoData" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentsByStatus_NoData(SpringappApplicationTests.java:925)
 ]]></failure>
@@ -1366,7 +1188,7 @@ MockHttpServletResponse:
           Cookies = []
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testUpdateAppointment" classname="com.examly.springapp.SpringappApplicationTests" time="0.005">
+  <testcase name="Day12_testUpdateAppointment" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
     <failure type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testUpdateAppointment(SpringappApplicationTests.java:955)
 ]]></failure>
@@ -1413,17 +1235,17 @@ MockHttpServletResponse:
 	at com.examly.springapp.SpringappApplicationTests.Day13_testExceptionDirectoryExists(SpringappApplicationTests.java:962)
 ]]></failure>
   </testcase>
-  <testcase name="Day13_testGlobalExceptionFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day13_testGlobalExceptionFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: GlobalExceptionHandler.java file should exist ==> expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_testGlobalExceptionFileExists(SpringappApplicationTests.java:969)
 ]]></failure>
   </testcase>
-  <testcase name="Day14test_configuartion_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day14test_configuartion_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists(SpringappApplicationTests.java:974)
 ]]></failure>
   </testcase>
-  <testcase name="Day15_testAOPLogFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002">
+  <testcase name="Day15_testAOPLogFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003">
     <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists(SpringappApplicationTests.java:979)
 ]]></failure>

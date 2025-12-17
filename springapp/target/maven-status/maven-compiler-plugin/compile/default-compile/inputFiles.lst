@@ -1,4 +1,8 @@
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/SpringappApplication.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/AppointmentController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/DoctorController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/MedicalRecordController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/PatientController.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Appointment.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Doctor.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/MedicalRecord.java
