@@ -3,3 +3,9 @@
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Doctor.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/MedicalRecord.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Patient.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/AdminRepository.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/AppointmentRepository.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/DoctorRepository.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/MedicalRecordRepository.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/PatientRecordRepositiory.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/PatientRepository.java

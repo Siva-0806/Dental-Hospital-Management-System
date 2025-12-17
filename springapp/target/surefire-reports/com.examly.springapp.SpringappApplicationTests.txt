@@ -1,44 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 79, Failures: 69, Errors: 0, Skipped: 0, Time elapsed: 3.663 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day5_test_DoctorRepository_File_Exists  Time elapsed: 0.007 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_DoctorRepository_File_Exists(SpringappApplicationTests.java:125)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_PatientRepository_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_PatientRepository_File_Exists(SpringappApplicationTests.java:130)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_AppointmentRepository_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_AppointmentRepository_File_Exists(SpringappApplicationTests.java:135)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_MedicalRecordRepository_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_MedicalRecordRepository_File_Exists(SpringappApplicationTests.java:140)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_DoctorRepository_Has_Repository_Annotation  Time elapsed: 0.003 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ Unable to verify @Repository annotation on DoctorRepository.
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_DoctorRepository_Has_Repository_Annotation(SpringappApplicationTests.java:151)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_PatientRepository_Has_Repository_Annotation  Time elapsed: 0.003 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ Unable to verify @Repository annotation on PatientRepository.
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_PatientRepository_Has_Repository_Annotation(SpringappApplicationTests.java:161)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_AppointmentRepository_Has_Repository_Annotation  Time elapsed: 0.003 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ Unable to verify @Repository annotation on AppointmentRepository.
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_AppointmentRepository_Has_Repository_Annotation(SpringappApplicationTests.java:171)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_MedicalRecordRepository_Has_Repository_Annotation  Time elapsed: 0.003 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ Unable to verify @Repository annotation on MedicalRecordRepository.
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_MedicalRecordRepository_Has_Repository_Annotation(SpringappApplicationTests.java:181)
-
-com.examly.springapp.SpringappApplicationTests.Day5_test_AdminRepository_Has_Repository_Annotation  Time elapsed: 0.003 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ Unable to verify @Repository annotation on AdminRepository.
-	at com.examly.springapp.SpringappApplicationTests.Day5_test_AdminRepository_Has_Repository_Annotation(SpringappApplicationTests.java:191)
-
-com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+Tests run: 79, Failures: 60, Errors: 0, Skipped: 0, Time elapsed: 4.411 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_File_Exists  Time elapsed: 0.007 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_File_Exists(SpringappApplicationTests.java:197)
 
@@ -46,19 +10,19 @@ com.examly.springapp.SpringappApplicationTests.Day6_test_PatientController_File_
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_PatientController_File_Exists(SpringappApplicationTests.java:202)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_AppointmentController_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_AppointmentController_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_AppointmentController_File_Exists(SpringappApplicationTests.java:207)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_File_Exists(SpringappApplicationTests.java:212)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_RestController_Annotation  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_RestController_Annotation  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on DoctorController.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_RestController_Annotation(SpringappApplicationTests.java:224)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_PatientController_Has_RestController_Annotation  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_PatientController_Has_RestController_Annotation  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on PatientController.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_PatientController_Has_RestController_Annotation(SpringappApplicationTests.java:234)
 
@@ -66,11 +30,11 @@ com.examly.springapp.SpringappApplicationTests.Day6_test_AppointmentController_H
 org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on AppointmentController.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_AppointmentController_Has_RestController_Annotation(SpringappApplicationTests.java:244)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_Has_RestController_Annotation  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_Has_RestController_Annotation  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ Unable to verify @RestController annotation on MedicalRecordController.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_MedicalRecordController_Has_RestController_Annotation(SpringappApplicationTests.java:254)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PostMapping  Time elapsed: 0.009 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PostMapping  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PostMapping(SpringappApplicationTests.java:279)
 
@@ -78,15 +42,15 @@ com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_Ge
 org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_GetMapping(SpringappApplicationTests.java:304)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PutMapping  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PutMapping  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_PutMapping(SpringappApplicationTests.java:329)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_DeleteMapping  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_DeleteMapping  Time elapsed: 0.011 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_DeleteMapping(SpringappApplicationTests.java:353)
 
-com.examly.springapp.SpringappApplicationTests.Day6_testCreateDoctor_NoBody_StatusBadRequest  Time elapsed: 0.069 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day6_testCreateDoctor_NoBody_StatusBadRequest  Time elapsed: 0.076 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<400> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day6_testCreateDoctor_NoBody_StatusBadRequest(SpringappApplicationTests.java:364)
 
@@ -94,11 +58,11 @@ com.examly.springapp.SpringappApplicationTests.Day6_testGetAllDoctor_StatusNoCot
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day6_testGetAllDoctor_StatusNoCotent(SpringappApplicationTests.java:371)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_RequestMapping  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_RequestMapping  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_RequestMapping(SpringappApplicationTests.java:395)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_RequestMapping  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_RequestMapping  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ PatientController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_RequestMapping(SpringappApplicationTests.java:419)
 
@@ -106,19 +70,19 @@ com.examly.springapp.SpringappApplicationTests.Day7_test_AppointmentController_H
 org.opentest4j.AssertionFailedError: ❌ AppointmentController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_AppointmentController_Has_RequestMapping(SpringappApplicationTests.java:443)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_MedicalRecordController_Has_RequestMapping  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_MedicalRecordController_Has_RequestMapping  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ MedicalRecordController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_MedicalRecordController_Has_RequestMapping(SpringappApplicationTests.java:467)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_AdminController_Has_RequestMapping  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_AdminController_Has_RequestMapping  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ AdminController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_AdminController_Has_RequestMapping(SpringappApplicationTests.java:491)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_PathVariable  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_PathVariable  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ DoctorController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_DoctorController_Has_PathVariable(SpringappApplicationTests.java:518)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_PathVariable  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_PathVariable  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: ❌ PatientController class not found.
 	at com.examly.springapp.SpringappApplicationTests.Day7_test_PatientController_Has_PathVariable(SpringappApplicationTests.java:546)
 
@@ -126,7 +90,7 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_DoctorService_File_Exis
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_DoctorService_File_Exists(SpringappApplicationTests.java:557)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_PatientService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_PatientService_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_PatientService_File_Exists(SpringappApplicationTests.java:562)
 
@@ -138,11 +102,11 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_MedicalRecordService_Fi
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_MedicalRecordService_File_Exists(SpringappApplicationTests.java:572)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_AdminService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_AdminService_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_AdminService_File_Exists(SpringappApplicationTests.java:577)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_DoctorServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_DoctorServiceImpl_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_DoctorServiceImpl_File_Exists(SpringappApplicationTests.java:582)
 
@@ -154,7 +118,7 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_AppointmentServiceImpl_
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_AppointmentServiceImpl_File_Exists(SpringappApplicationTests.java:592)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_MedicalRecordServiceImpl_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_MedicalRecordServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_MedicalRecordServiceImpl_File_Exists(SpringappApplicationTests.java:597)
 
@@ -162,7 +126,7 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_AdminServiceImpl_File_E
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_AdminServiceImpl_File_Exists(SpringappApplicationTests.java:602)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testAddDoctor  Time elapsed: 0.007 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testAddDoctor  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testAddDoctor(SpringappApplicationTests.java:616)
 
@@ -170,43 +134,43 @@ com.examly.springapp.SpringappApplicationTests.Day8_testGetAllDoctors  Time elap
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testGetAllDoctors(SpringappApplicationTests.java:627)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testGetDoctorById  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testGetDoctorById  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testGetDoctorById(SpringappApplicationTests.java:638)
 
-com.examly.springapp.SpringappApplicationTests.Day8_testUpdateDoctor  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_testUpdateDoctor  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day8_testUpdateDoctor(SpringappApplicationTests.java:653)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied(SpringappApplicationTests.java:666)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied(SpringappApplicationTests.java:675)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_SortingPresent  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_SortingPresent  Time elapsed: 0.022 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_SortingPresent(SpringappApplicationTests.java:684)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayExists  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayExists  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayExists(SpringappApplicationTests.java:694)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists(SpringappApplicationTests.java:703)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists(SpringappApplicationTests.java:712)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testAddPatient  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testAddPatient  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testAddPatient(SpringappApplicationTests.java:727)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetPatientById  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetPatientById  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetPatientById(SpringappApplicationTests.java:738)
 
@@ -222,15 +186,15 @@ com.examly.springapp.SpringappApplicationTests.Day10_testUpdateDoctor  Time elap
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateDoctor(SpringappApplicationTests.java:792)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testAddMedicalRecord  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testAddMedicalRecord  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testAddMedicalRecord(SpringappApplicationTests.java:812)
 
-com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Positive  Time elapsed: 0.033 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Positive  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Positive(SpringappApplicationTests.java:828)
 
-com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Negative  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Negative  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Negative(SpringappApplicationTests.java:859)
 
@@ -238,11 +202,11 @@ com.examly.springapp.SpringappApplicationTests.Day11_testGetMedicalRecordById  T
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testGetMedicalRecordById(SpringappApplicationTests.java:868)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testUpdateMedicalRecord  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testUpdateMedicalRecord  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testUpdateMedicalRecord(SpringappApplicationTests.java:882)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testAddAppointment  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testAddAppointment  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testAddAppointment(SpringappApplicationTests.java:904)
 
@@ -258,7 +222,7 @@ com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentById  Tim
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentById(SpringappApplicationTests.java:935)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testUpdateAppointment  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testUpdateAppointment  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testUpdateAppointment(SpringappApplicationTests.java:955)
 
