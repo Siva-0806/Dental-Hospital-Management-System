@@ -1,50 +1,42 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 79, Failures: 17, Errors: 1, Skipped: 0, Time elapsed: 5.054 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_DeleteMapping  Time elapsed: 0.009 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ No @DeleteMapping method found in DoctorController ==> expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_DoctorController_Has_DeleteMapping(SpringappApplicationTests.java:350)
-
-com.examly.springapp.SpringappApplicationTests.Day6_testGetAllDoctor_StatusNoCotent  Time elapsed: 0.16 s  <<< FAILURE!
-java.lang.AssertionError: Status expected:<204> but was:<200>
-	at com.examly.springapp.SpringappApplicationTests.Day6_testGetAllDoctor_StatusNoCotent(SpringappApplicationTests.java:371)
-
-com.examly.springapp.SpringappApplicationTests.Day10_testAddDoctor  Time elapsed: 0.009 s  <<< FAILURE!
+Tests run: 79, Failures: 15, Errors: 1, Skipped: 0, Time elapsed: 4.195 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day10_testAddDoctor  Time elapsed: 0.01 s  <<< FAILURE!
 java.lang.AssertionError: No value at JSON path "$.roomNumber"
 	at com.examly.springapp.SpringappApplicationTests.Day10_testAddDoctor(SpringappApplicationTests.java:774)
 Caused by: com.jayway.jsonpath.PathNotFoundException: No results for path: $['roomNumber']
 
-com.examly.springapp.SpringappApplicationTests.Day10_testUpdateDoctor  Time elapsed: 0.011 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateDoctor  Time elapsed: 0.012 s  <<< FAILURE!
 java.lang.AssertionError: No value at JSON path "$.roomNumber"
 	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateDoctor(SpringappApplicationTests.java:795)
 Caused by: com.jayway.jsonpath.PathNotFoundException: No results for path: $['roomNumber']
 
-com.examly.springapp.SpringappApplicationTests.Day11_testAddMedicalRecord  Time elapsed: 0.011 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testAddMedicalRecord  Time elapsed: 0.008 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testAddMedicalRecord(SpringappApplicationTests.java:812)
 
-com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Positive  Time elapsed: 0.015 s  <<< ERROR!
+com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Positive  Time elapsed: 0.013 s  <<< ERROR!
 java.lang.NullPointerException: Cannot invoke "com.fasterxml.jackson.databind.JsonNode.asLong()" because the return value of "com.fasterxml.jackson.databind.JsonNode.get(String)" is null
 	at com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Positive(SpringappApplicationTests.java:834)
 
-com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Negative  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Negative  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMedicalRecordsByPatient_Negative(SpringappApplicationTests.java:859)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testGetMedicalRecordById  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testGetMedicalRecordById  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testGetMedicalRecordById(SpringappApplicationTests.java:868)
 
-com.examly.springapp.SpringappApplicationTests.Day11_testUpdateMedicalRecord  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day11_testUpdateMedicalRecord  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testUpdateMedicalRecord(SpringappApplicationTests.java:882)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testAddAppointment  Time elapsed: 0.006 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testAddAppointment  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<405>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testAddAppointment(SpringappApplicationTests.java:904)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentsByStatus_Positive  Time elapsed: 0.016 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentsByStatus_Positive  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentsByStatus_Positive(SpringappApplicationTests.java:914)
 
@@ -56,11 +48,11 @@ com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentById  Tim
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAppointmentById(SpringappApplicationTests.java:935)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testUpdateAppointment  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testUpdateAppointment  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testUpdateAppointment(SpringappApplicationTests.java:955)
 
-com.examly.springapp.SpringappApplicationTests.Day13_testExceptionDirectoryExists  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_testExceptionDirectoryExists  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: Exception directory should exist ==> expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_testExceptionDirectoryExists(SpringappApplicationTests.java:962)
 
@@ -68,11 +60,11 @@ com.examly.springapp.SpringappApplicationTests.Day13_testGlobalExceptionFileExis
 org.opentest4j.AssertionFailedError: GlobalExceptionHandler.java file should exist ==> expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_testGlobalExceptionFileExists(SpringappApplicationTests.java:969)
 
-com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists(SpringappApplicationTests.java:974)
 
-com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists(SpringappApplicationTests.java:979)
 

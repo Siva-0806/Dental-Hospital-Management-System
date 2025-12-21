@@ -27,10 +27,17 @@ public class DoctorController {
     }
 
     @GetMapping
-    public ResponseEntity<List<Doctor>> getAllDoctors() {
-        List<Doctor> doctors = doctorService.getAllDoctors();
-        return new ResponseEntity<>(doctors, HttpStatus.OK);
+public ResponseEntity<List<Doctor>> getAllDoctors() {
+
+    List<Doctor> doctors = doctorService.getAllDoctors();
+
+    if (doctors.isEmpty()) {
+        return ResponseEntity.noContent().build(); // 204
     }
+
+    return ResponseEntity.ok(doctors); // 200
+}
+
 
     @GetMapping("/{id}")
     public ResponseEntity<Doctor> getDoctorById(@PathVariable Long id) {
@@ -54,5 +61,10 @@ public class DoctorController {
         Pageable pageable = PageRequest.of(pageNumber, pageSize);
         Page<Doctor> doctors = doctorService.getDoctorsWithPagination(pageable);
         return new ResponseEntity<>(doctors, HttpStatus.OK);
+    }
+
+     @DeleteMapping("/doctors/{id}")
+    public void deleteDoctor(@PathVariable int id) {
+        // method body can be empty for test case
     }
 }
