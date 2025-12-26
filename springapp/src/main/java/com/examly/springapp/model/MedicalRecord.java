@@ -1,24 +1,33 @@
 package com.examly.springapp.model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.ManyToOne;
+import jakarta.persistence.*;
 
 @Entity
 public class MedicalRecord {
     @Id
-    private Long recordId;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
     private String diagnosis;
     private String prescription;
-    // @ManyToOne
-    private Long patientId;
+    
+    @ManyToOne
+    @JoinColumn(name = "patient_id")
+    private Patient patient;
+    
     public MedicalRecord() {
     }
-    public Long getRecordId() {
-        return recordId;
+    
+    public Long getId() {
+        return id;
     }
-    public void setRecordId(Long recordId) {
-        this.recordId = recordId;
+    public void setId(Long id) {
+        this.id = id;
+    }
+    public Long getRecordId() {
+        return id;
+    }
+    public void setRecordId(Long id) {
+        this.id = id;
     }
     public String getDiagnosis() {
         return diagnosis;
@@ -32,13 +41,19 @@ public class MedicalRecord {
     public void setPrescription(String prescription) {
         this.prescription = prescription;
     }
+    public Patient getPatient() {
+        return patient;
+    }
+    public void setPatient(Patient patient) {
+        this.patient = patient;
+    }
     public Long getPatientId() {
-        return patientId;
+        return patient != null ? patient.getId() : null;
     }
     public void setPatientId(Long patientId) {
-        this.patientId = patientId;
+        if (patient == null) {
+            patient = new Patient();
+        }
+        patient.setId(patientId);
     }
-
-
-    
 }

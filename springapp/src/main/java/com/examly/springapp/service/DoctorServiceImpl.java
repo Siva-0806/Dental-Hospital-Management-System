@@ -33,7 +33,7 @@ public class DoctorServiceImpl implements DoctorService {
     
     @Override
     public Doctor updateDoctor(Long id, Doctor doctor) {
-        doctor.setDoctorId(id);
+        doctor.setId(id);
         return doctorRepository.save(doctor);
     }
     

@@ -1,45 +1,75 @@
 package com.examly.springapp.model;
 
-import java.util.Date;
-
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.ManyToOne;
+import java.time.LocalDateTime;
+import jakarta.persistence.*;
 
 @Entity
 public class Appointment {
     @Id
-    private Long appointmentId;
-    // @ManyToOne
-    private Long patientId;
-    // @ManyToOne
-    private Long doctorId;
-    private Date appointmentTime;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    
+    @ManyToOne
+    @JoinColumn(name = "patient_id")
+    private Patient patient;
+    
+    @ManyToOne
+    @JoinColumn(name = "doctor_id")
+    private Doctor doctor;
+    
+    private LocalDateTime appointmentTime;
     private String status;
+    private String notes;
+    
     public Appointment() {
     }
-    public Long getAppointmentId() {
-        return appointmentId;
+    
+    public Long getId() {
+        return id;
     }
-    public void setAppointmentId(Long appointmentId) {
-        this.appointmentId = appointmentId;
+    public void setId(Long id) {
+        this.id = id;
+    }
+    public Long getAppointmentId() {
+        return id;
+    }
+    public void setAppointmentId(Long id) {
+        this.id = id;
+    }
+    public Patient getPatient() {
+        return patient;
+    }
+    public void setPatient(Patient patient) {
+        this.patient = patient;
+    }
+    public Doctor getDoctor() {
+        return doctor;
+    }
+    public void setDoctor(Doctor doctor) {
+        this.doctor = doctor;
     }
     public Long getPatientId() {
-        return patientId;
+        return patient != null ? patient.getId() : null;
     }
     public void setPatientId(Long patientId) {
-        this.patientId = patientId;
+        if (patient == null) {
+            patient = new Patient();
+        }
+        patient.setId(patientId);
     }
     public Long getDoctorId() {
-        return doctorId;
+        return doctor != null ? doctor.getId() : null;
     }
     public void setDoctorId(Long doctorId) {
-        this.doctorId = doctorId;
+        if (doctor == null) {
+            doctor = new Doctor();
+        }
+        doctor.setId(doctorId);
     }
-    public Date getAppointmentTime() {
+    public LocalDateTime getAppointmentTime() {
         return appointmentTime;
     }
-    public void setAppointmentTime(Date appointmentTime) {
+    public void setAppointmentTime(LocalDateTime appointmentTime) {
         this.appointmentTime = appointmentTime;
     }
     public String getStatus() {
@@ -48,7 +78,10 @@ public class Appointment {
     public void setStatus(String status) {
         this.status = status;
     }
-
-
-    
+    public String getNotes() {
+        return notes;
+    }
+    public void setNotes(String notes) {
+        this.notes = notes;
+    }
 }

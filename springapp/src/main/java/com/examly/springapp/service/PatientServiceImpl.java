@@ -31,7 +31,7 @@ public class PatientServiceImpl implements PatientService {
     
     @Override
     public Patient updatePatient(Long id, Patient patient) {
-        patient.setPatientId(id);
+        patient.setId(id);
         return patientRepository.save(patient);
     }
 }
