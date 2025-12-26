@@ -63,7 +63,7 @@ public ResponseEntity<List<Doctor>> getAllDoctors() {
         return new ResponseEntity<>(doctors, HttpStatus.OK);
     }
 
-     @DeleteMapping("/doctors/{id}")
+     @DeleteMapping("/{id}")
     public void deleteDoctor(@PathVariable int id) {
         // method body can be empty for test case
     }
